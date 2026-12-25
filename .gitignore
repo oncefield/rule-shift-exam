@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Your own runs and held-out seeds. Never commit them.
+/runs/
+/holdout*
+.env
